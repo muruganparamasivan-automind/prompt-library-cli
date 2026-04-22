@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Text Summarizer",
+    "slug": "text-summarizer",
+    "content": "Summarize the following text in {{length}}:\n\n{{text}}\n\nProvide only the summary, no preamble.",
+    "description": "Summarize any text at any length",
+    "tags": ["summarization", "writing"],
+    "category": "writing",
+    "models": ["claude-opus-4-5", "gpt-4o", "gemini-1.5-pro"],
+    "version": "1.0.0"
+  },
+  {
+    "name": "Code Reviewer",
+    "slug": "code-reviewer",
+    "content": "Review this {{language}} code for bugs, performance issues, and best practices:\n\n```{{language}}\n{{code}}\n```\n\nFormat your review as:\n1. **Critical Issues** (must fix)\n2. **Improvements** (should fix)\n3. **Suggestions** (nice to have)\n4. **Overall Score**: X/10",
+    "system": "You are a senior software engineer with 15+ years of experience. Be specific and actionable in your feedback.",
+    "description": "Comprehensive code review with prioritized feedback",
+    "tags": ["coding", "review", "engineering"],
+    "category": "coding",
+    "version": "1.0.0"
+  },
+  {
+    "name": "Email Drafter",
+    "slug": "email-drafter",
+    "content": "Write a professional email with the following details:\n\nTo: {{recipient}}\nPurpose: {{purpose}}\nTone: {{tone}}\nKey points to include: {{key_points}}\n\nWrite only the email body (no subject line unless specifically requested).",
+    "description": "Draft professional emails for any purpose",
+    "tags": ["email", "writing", "business"],
+    "category": "writing",
+    "version": "1.0.0"
+  },
+  {
+    "name": "Data Analyst",
+    "slug": "data-analyst",
+    "content": "Analyze this data and answer the question:\n\nData:\n{{data}}\n\nQuestion: {{question}}\n\nProvide:\n1. Direct answer to the question\n2. Key insights from the data\n3. Confidence level (High/Medium/Low) and why",
+    "system": "You are an expert data analyst. Base your analysis strictly on the provided data. Flag any limitations or assumptions clearly.",
+    "description": "Answer questions about any dataset",
+    "tags": ["analysis", "data", "insights"],
+    "category": "analysis",
+    "version": "1.0.0"
+  },
+  {
+    "name": "System Prompt Builder",
+    "slug": "system-prompt-builder",
+    "content": "Create an optimal system prompt for an AI assistant with these requirements:\n\nRole: {{role}}\nAudience: {{audience}}\nKey behaviors: {{behaviors}}\nRestrictions: {{restrictions}}\n\nGenerate a production-ready system prompt that will make the AI perform this role excellently.",
+    "description": "Generate high-quality system prompts for any AI role",
+    "tags": ["meta", "prompt-engineering", "system-prompts"],
+    "category": "general",
+    "version": "1.0.0"
+  }
+]

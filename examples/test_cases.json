@@ -1,0 +1,29 @@
+[
+  {
+    "description": "Basic summarization",
+    "input_vars": {
+      "text": "Artificial intelligence is transforming industries. Companies are investing billions in AI research. The technology enables automation of complex tasks previously requiring human intelligence.",
+      "length": "2 sentences"
+    },
+    "expected": "A concise 2-sentence summary covering AI transformation of industries and investment",
+    "pass_threshold": 6.0
+  },
+  {
+    "description": "Technical content summarization",
+    "input_vars": {
+      "text": "RAG (Retrieval-Augmented Generation) combines vector search with LLM generation. Documents are chunked, embedded, stored in a vector database. At query time, relevant chunks are retrieved and provided as context to the LLM.",
+      "length": "1 sentence"
+    },
+    "expected": "RAG combines vector search with LLM generation using retrieved document chunks as context",
+    "pass_threshold": 7.0
+  },
+  {
+    "description": "Edge case - very short input",
+    "input_vars": {
+      "text": "AI is useful.",
+      "length": "1 sentence"
+    },
+    "expected": "Short accurate summary",
+    "pass_threshold": 5.0
+  }
+]
